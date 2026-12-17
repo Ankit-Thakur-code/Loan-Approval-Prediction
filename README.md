@@ -99,15 +99,21 @@ An interactive user interface was developed using Streamlit, allowing users to e
 
 ### 1. Loan Approval Predictor Interface
 
-![Application Interface](screenshots/interface.png)
+Interactive Streamlit interface for entering applicant details.
+
+![Application Interface](screenshots/interface.webp.png)
 
 ### 2. Loan Approved Prediction
 
-![Loan Approved](screenshots/approved.png)
+Example of a loan approval prediction with a model confidence score of 81.04%.
+
+![Loan Approved](screenshots/approved.webp.png)
 
 ### 3. Loan Rejected Prediction
 
-![Loan Rejected](screenshots/rejected.png)
+Example of a loan rejection prediction with a model confidence score of 78.44%.
+
+![Loan Rejected](screenshots/rejected.webp.png)
 
 ## Repository Structure
 
